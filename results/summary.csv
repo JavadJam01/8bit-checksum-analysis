@@ -1,0 +1,19 @@
+dataset,operation,processed_inputs,occupied_values,max_frequency,most_frequent_value
+usernames,Addition (+),624370,256,3585,128
+usernames,Subtraction (-),624370,256,3660,88
+usernames,Multiplication (*),624370,256,134083,0
+usernames,Division (/),624370,1,624370,0
+usernames,Bitwise AND (&),624370,84,323989,96
+usernames,Bitwise OR (|),624370,78,504842,127
+usernames,Bitwise XOR (^),624370,128,15010,0
+usernames,Bitwise XNOR (~^),624370,256,14918,255
+usernames,Rotating XOR,624370,256,2806,51
+passwords,Addition (+),755994,256,5544,54
+passwords,Subtraction (-),755994,256,5788,46
+passwords,Multiplication (*),755994,256,222731,0
+passwords,Division (/),755994,5,755990,0
+passwords,Bitwise AND (&),755994,98,261169,96
+passwords,Bitwise OR (|),755994,86,487609,127
+passwords,Bitwise XOR (^),755994,128,36127,0
+passwords,Bitwise XNOR (~^),755994,256,35826,255
+passwords,Rotating XOR,755994,256,4110,0

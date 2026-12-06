@@ -1,0 +1,4 @@
+checksum_analysis
+test_checksums
+*.o
+data/
